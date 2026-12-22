@@ -404,6 +404,53 @@ section[id], h2[id] { scroll-margin-top: 96px; }
   .stage-shot .phone { width: 230px; }
 }
 
+/* ── Partner ───────────────────────────────────────────── */
+
+.partners { margin-top: 96px; scroll-margin-top: 96px; }
+.partners h2 { font-size: clamp(34px, 5.4vw, 66px); margin: 36px 0 18px; }
+.partners .p-intro { color: var(--soft); font-size: 17px; max-width: 520px; margin: 0 0 32px; }
+.partner-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  list-style: none;
+  margin: 0;
+  padding: 1px 0;
+  background: var(--border);
+}
+.partner-list li { background: var(--dark); }
+.partner-list a {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+  min-height: 176px;
+  padding: 24px 20px;
+  color: var(--line);
+  text-decoration: none;
+  transition: background 0.18s ease;
+}
+.partner-list a:hover { background: var(--slate); color: var(--line); }
+.p-name {
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 900;
+  font-size: clamp(22px, 2.4vw, 28px);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+.p-meta { color: var(--soft); font-size: 15px; }
+.p-event { font-family: var(--mono); font-size: 13px; color: var(--line); }
+.p-insta { margin-top: auto; padding-top: 12px; font-family: var(--mono); font-size: 13px; color: var(--teal); overflow-wrap: anywhere; }
+.p-join { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding-top: 28px; }
+.p-join p { color: var(--soft); margin: 0; }
+
+@media (max-width: 900px) { .partner-list { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) {
+  .partner-list { grid-template-columns: 1fr; }
+  .partner-list a { min-height: 0; padding: 20px 4px; }
+}
+
 /* ── Abschluss-Band ────────────────────────────────────── */
 
 .finale {
