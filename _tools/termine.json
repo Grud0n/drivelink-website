@@ -96,7 +96,7 @@
     },
     {
       "slug": "oz-deluxe-oschatz", "name": "OZ Deluxe 2027", "art": "Tuningtreffen",
-      "ort": "Oschatz", "region": "Sachsen", "land": "DE", "venue": "Altes Tonwerk Oschatz", "strasse": "Tonwerke 2", "plz": "04758", "koord": [51.296, 13.085],
+      "ort": "Oschatz", "region": "Sachsen", "land": "DE", "venue": "Altes Tonwerk Oschatz", "strasse": "Tonwerke 2", "plz": "04758", "koord": [51.2716, 13.1165],
       "termine": [{"start": "2027-05-08T17:00"}],
       "zeit": "ab 17 Uhr, Einlass für Fahrzeuge ab 16 Uhr", "eintritt": "5 € für Besucher, 15 € pro Fahrzeug", "preis": 5,
       "text": "OZ Deluxe ist das kleinere, ausgewählte Event von OZ SunDaylight. Es findet 2027 zum zweiten Mal statt, im Alten Tonwerk in Oschatz, markenoffen und mit rund 150 Fahrzeugen.",
