@@ -135,6 +135,10 @@ nav.site a.lang::before { content: ''; display: inline-block; width: 1px; height
   nav.site a.lang { position: absolute; top: 8px; right: 12px; margin: 0; }
   nav.site a.lang::before { display: none; }
 }
+@media (max-width: 460px) {
+  /* Fünf Punkte passen nicht in eine Zeile: Support steht mobil nur im Footer */
+  nav.site a[href$="autotreffen-termine.html"] ~ a[href$="support.html"] { display: none; }
+}
 
 /* ── Roadbook-Leiste (Mono-Zeile mit Linie) ─────────────── */
 
@@ -528,6 +532,10 @@ main.page h1 {
   hyphens: auto;
   -webkit-hyphens: auto;
   overflow-wrap: anywhere;
+  /* nur wirklich lange Wörter trennen, sonst entsteht "PU-BLIC" */
+  hyphenate-limit-chars: 14 6 6;
+  -webkit-hyphenate-limit-before: 6;
+  -webkit-hyphenate-limit-after: 6;
 }
 
 main.page .updated { color: var(--muted); font-family: var(--mono); font-size: 13px; margin-bottom: 40px; }
@@ -547,6 +555,10 @@ main.page h2 {
   hyphens: auto;
   -webkit-hyphens: auto;
   overflow-wrap: anywhere;
+  /* nur wirklich lange Wörter trennen, sonst entsteht "PU-BLIC" */
+  hyphenate-limit-chars: 14 6 6;
+  -webkit-hyphenate-limit-before: 6;
+  -webkit-hyphenate-limit-after: 6;
 }
 
 main.page h3 { font-family: var(--display); font-weight: 800; font-size: 17px; margin: 0 0 6px; }
@@ -1048,3 +1060,53 @@ main.page .finish p { margin: 0; }
 main.page .cv-strag p { font-size: 3.3cqw; color: var(--app-text); }
 main.page .ce-step > p { font-size: 3.7cqw; color: var(--app-text2); }
 main.page .ce-done > p { font-size: 2.9cqw; }
+
+/* ============================================================
+   Terminseiten (erzeugt von _tools/build.py) + App-Vergleich
+   ============================================================ */
+.crumbs { font-family: var(--mono); font-size: 13px; color: var(--muted); margin: 0 0 22px; }
+.crumbs a { display: inline-block; padding: 12px 0; color: var(--soft); }
+main.page .t-src { font-family: var(--mono); font-size: 13px; color: var(--muted); margin: 18px 0 0; }
+main.page .t-past { border-left: 3px solid var(--red); padding: 4px 0 4px 14px; color: var(--line); }
+
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 0; }
+.jump a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px;
+  border: 1px solid var(--border); color: var(--line); text-decoration: none;
+  font-family: var(--mono); font-size: 14px;
+}
+.jump a:hover { border-color: var(--line); }
+
+main.page .term-list { list-style: none; padding: 0; margin: 0; }
+.term-list li { border-bottom: 1px solid var(--border); }
+.term-list a {
+  display: grid; grid-template-columns: 116px 1fr auto; gap: 4px 20px; align-items: baseline;
+  padding: 16px 0; color: var(--line); text-decoration: none;
+}
+.term-list time { font-family: var(--mono); font-weight: 600; font-size: 15px; color: var(--teal-glow); white-space: nowrap; }
+.term-list .t-main { min-width: 0; }
+.term-list strong { font-family: var(--display); font-weight: 800; font-size: 17px; }
+.term-list a:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.term-list .t-theme { display: block; color: var(--line); font-size: 15px; }
+.term-list .t-sub { display: block; color: var(--soft); font-size: 14px; }
+.term-list .t-fee { font-family: var(--mono); font-size: 13px; color: var(--soft); white-space: nowrap; }
+@media (max-width: 560px) {
+  .term-list a { grid-template-columns: 1fr auto; }
+  .term-list .t-main { grid-column: 1 / -1; grid-row: 2; }
+}
+
+.facts { margin: 8px 0 0; border-top: 2px solid var(--line); }
+.facts > div { display: grid; grid-template-columns: 150px 1fr; gap: 4px 20px; padding: 14px 0; border-bottom: 1px solid var(--border); }
+.facts dt { font-family: var(--mono); font-size: 14px; color: var(--soft); }
+.facts dd { margin: 0; color: var(--line); font-size: 16px; }
+main.page .facts .t-dates { list-style: none; padding: 0; margin: 0; }
+main.page .facts .t-dates li { color: var(--line); padding: 3px 0; }
+main.page .facts .t-dates li.past { color: var(--muted); text-decoration: line-through; }
+@media (max-width: 560px) { .facts > div { grid-template-columns: 1fr; } }
+
+.picks li { margin-bottom: 10px; }
+.compare.wide { min-width: 860px; }
+.compare.wide td:first-child { white-space: nowrap; }
+.compare.wide thead th:last-child, .compare.wide td:last-child { color: var(--soft); }
+.compare.wide tr.own td { background: var(--slate); color: var(--line); }
+.compare.wide tr.own td:first-child { padding-left: 12px; }

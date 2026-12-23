@@ -1,0 +1,238 @@
+{
+  "_hinweis": "Geprüfte Treffen für drivelink-app.de. Nur eintragen, was der Veranstalter selbst bestätigt hat (Website, Ticketshop, Nachricht). Danach: python3 _tools/build.py",
+  "treffen": [
+    {
+      "slug": "toyota-collection-koeln", "name": "Toyota Collection Köln: Public Openings 2027", "kurz": "Toyota Collection", "art": "Markentreffen",
+      "ort": "Köln", "region": "Nordrhein-Westfalen", "land": "DE", "venue": "Toyota Collection", "strasse": "Toyota-Allee 2", "plz": "50858",
+      "termine": [
+        {"start": "2027-01-02T10:00", "ende": "2027-01-02T14:00", "thema": "Jahresauftakt, Fanbörse und 30 Jahre Avensis"},
+        {"start": "2027-02-06T10:00", "ende": "2027-02-06T14:00", "thema": "Offroad-Tag: Land Cruiser, Hilux & Co."},
+        {"start": "2027-03-06T10:00", "ende": "2027-03-06T14:00", "thema": "30 Jahre Prius, 15 Jahre Hybrid-Motorsport"},
+        {"start": "2027-04-03T10:00", "ende": "2027-04-03T14:00", "thema": "Motorsport und GR-Modelle"},
+        {"start": "2027-05-01T10:00", "ende": "2027-05-01T14:00", "thema": "Lexus Heritage Day"},
+        {"start": "2027-06-05T10:00", "ende": "2027-06-05T14:00", "thema": "JDM / Exoten und Century Meet"},
+        {"start": "2027-07-03T10:00", "ende": "2027-07-03T14:00", "thema": "Hachiroku Day / 86 Meet"},
+        {"start": "2027-08-07T10:00", "ende": "2027-08-07T14:00", "thema": "Celica, Supra und 2000 GT Meet"},
+        {"start": "2027-09-04T10:00", "ende": "2027-09-04T14:00", "thema": "MR2: Der Midship Runabout Day"},
+        {"start": "2027-10-02T10:00", "ende": "2027-10-02T14:00", "thema": "Klein und kompakt: Starlet, Yaris, Corolla & Co."},
+        {"start": "2027-11-06T10:00", "ende": "2027-11-06T14:00", "thema": "High Mileage Day"},
+        {"start": "2027-12-04T10:00", "ende": "2027-12-04T14:00", "thema": "Jahresabschluss / RAV4"}
+      ],
+      "zeit": "jeweils 10 bis 14 Uhr", "eintritt": "frei", "preis": 0,
+      "text": "Die Toyota Collection in Köln öffnet 2027 an jedem ersten Samstag im Monat ihre Türen. Jeder Termin hat ein eigenes Thema, vom Offroad-Tag bis zum Supra-Meet. Am 5. Juni sind ausdrücklich alle JDM-Fahrzeuge willkommen, nicht nur Toyota.",
+      "punkte": ["Rund 75 Fahrzeuge aus der Toyota-Geschichte, ohne Absperrung", "Kostenlose Führungen zweimal pro Öffnungstag", "Am 2. Januar mit Fanbörse: Tische für Sammler nach Anmeldung"],
+      "veranstalter": "Toyota Collection", "links": [["Offizielle Website", "https://www.toyota-collection.de/"], ["Instagram", "https://www.instagram.com/toyota_collection/"]],
+      "quelle": "toyota-collection.de", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "mtm-ice-race", "name": "MTM Ice Race 2027", "art": "Eisrennen",
+      "ort": "Tragöß", "region": "Steiermark", "land": "AT", "venue": "Winterfahrtraining Zenz", "strasse": "Pichl-Großdorf 27", "plz": "8612",
+      "termine": [{"start": "2027-01-16T09:00"}],
+      "zeit": "ab 9 Uhr", "eintritt": "20 € im Vorverkauf, Kinder bis 12 Jahre frei", "preis": 20,
+      "text": "Rennen auf Eis und Schnee mitten in den steirischen Bergen: Beim MTM Ice Race fahren mehrere Fahrzeugklassen gegeneinander, dazwischen gibt es Showruns. Angekündigt ist auch ein originales Rallyecross-Auto von Ken Block.",
+      "punkte": ["Eisrennen in verschiedenen Fahrzeugklassen", "Showruns mit Rallyeautos und Sportwagen", "Fahrer können sich beim Veranstalter bewerben"],
+      "veranstalter": "MTM Michael Tautscher Motorsport", "links": [["Offizielle Website", "https://zenzsee.at/ice-race-2027/"], ["Instagram", "https://www.instagram.com/winterfahrtraining_zenz/"]],
+      "quelle": "zenzsee.at", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "ice-king-battle-schoeneck", "name": "RD48 Ice King Battle 2027", "kurz": "Ice King Battle", "art": "Motorsport-Show",
+      "ort": "Schöneck/Vogtland", "region": "Sachsen", "land": "DE", "venue": "Skiwelt Schöneck", "strasse": "Hohe Reuth 9", "plz": "08261", "koord": [50.389, 12.347],
+      "termine": [{"start": "2027-01-22", "ende": "2027-01-23"}],
+      "zeit": "Freitag Qualifying und Night Session, Samstag K.-o.-Battles und Finale", "eintritt": "Tickets online",
+      "text": "400 Meter bergauf auf einer schwarzen Skipiste: Beim Ice King Battle im Vogtland treten Rallyeautos, Drag-Racer und Hypercars im K.-o.-Modus gegeneinander an. 2026 waren laut Veranstalter 10.000 Besucher da, und die Tickets waren ausverkauft.",
+      "punkte": ["Freitag, 22. Januar: Technikabnahme, Qualifying, abends Night Session unter Flutlicht", "Samstag, 23. Januar: K.-o.-Battles, Finale, Siegerehrung und Aftershow", "Mehr als 45 Fahrzeuge mit bis zu 2.000 PS"],
+      "veranstalter": "RD48", "links": [["Offizielle Website und Tickets", "https://icekingbattle.de/"]],
+      "quelle": "icekingbattle.de", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "happy-low-year-zwickau", "name": "Happy Low Year 2027", "art": "Tuningtreffen",
+      "ort": "Zwickau", "region": "Sachsen", "land": "DE", "venue": "Sparkassen-Arena Zwickau", "strasse": "Bergmannsstraße 1", "plz": "08056", "koord": [50.704, 12.497],
+      "termine": [{"start": "2027-02-20T18:00"}],
+      "zeit": "ab 18 Uhr", "eintritt": "ab 10 €", "preis": 10,
+      "text": "GSGM Events startet mit Happy Low Year in das Tuningjahr. Das Treffen läuft im Winter-Look mit Lichterketten und Feuertonnen an der Sparkassen-Arena in Zwickau.",
+      "punkte": ["Show & Shine mit Top-3-Wertung", "dB-Contest", "Feuertonnen, Glühwein, Waffel- und Rösterstand"],
+      "veranstalter": "GSGM Events", "links": [["Tickets bei Eventim Light", "https://www.eventim-light.com/de/a/64522d31d0c3b3664d9fcffa"], ["Instagram", "https://www.instagram.com/gsgm.events/"]],
+      "quelle": "Ticketshop des Veranstalters", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "pole-position-halle", "name": "Pole Position 2027", "art": "Tuningmesse",
+      "ort": "Halle (Saale)", "region": "Sachsen-Anhalt", "land": "DE", "venue": "Halle Messe", "strasse": "Messestraße 10", "plz": "06116", "koord": [51.452, 12.026],
+      "termine": [{"start": "2027-04-10T09:00"}],
+      "zeit": "Einlass ab 9 Uhr mit Vorverkaufsticket, ab 10 Uhr mit Tageskasse", "eintritt": "20 € Early Bird, 25 € Late Bird, 30 € Tageskasse, Kinder bis 14 Jahre frei", "preis": 20,
+      "text": "Indoor-Tuningmesse zum Saisonstart: Pole Position belegt mehr als 12.000 m² in der Halle Messe und dazu das Freigelände. Wer sein Auto zeigen will, bewirbt sich vorab über die Website.",
+      "punkte": ["Show & Shine mit Tuning-Fahrzeugen, Sportwagen, Oldtimern und Rennwagen", "Sound-Battles und Live-DJs", "Offroad-Zone im Außenbereich", "Kostenlose Besucherparkplätze"],
+      "veranstalter": "Pole Position", "links": [["Offizielle Website und Tickets", "https://pole1.de/"]],
+      "quelle": "pole1.de", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "german-racewars-eisenach", "name": "German RaceWars 2027", "art": "Motorsport-Festival",
+      "ort": "Hörselberg-Hainich", "ort_lang": "Eisenach-Kindel", "region": "Thüringen", "land": "DE", "venue": "Flugplatz Eisenach-Kindel", "strasse": "", "plz": "99820", "koord": [50.993, 10.478],
+      "termine": [{"start": "2027-05-06", "ende": "2027-05-09", "thema": "Mai-Event"}, {"start": "2027-09-03", "ende": "2027-09-05", "thema": "September-Event"}],
+      "zeit": "Mai: Anreise schon am Mittwoch, 5. Mai möglich. September: keine Vortagesanreise", "eintritt": "Tickets online",
+      "text": "Viertelmeile, Drift und Partynächte auf dem Flugplatz Eisenach-Kindel: Die German RaceWars finden 2027 zweimal statt, einmal im Mai und einmal im September.",
+      "punkte": ["Viertelmeile-Rennen auf dem abgesperrten Flugplatz", "DriftWars mit internationalen Fahrern", "Fahrzeug-Contest am Samstag, 4. September", "Partys mit Sound- und Lichtshow"],
+      "veranstalter": "German RaceWars", "links": [["Offizielle Website", "https://www.german-racewars.com/"], ["Tickets", "https://www.german-racewars.com/produkt-kategorie/grw-tickets/"], ["Instagram", "https://www.instagram.com/german_racewars/"]],
+      "quelle": "german-racewars.com", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "tuning-world-bodensee", "name": "Tuning World Bodensee 2027", "art": "Tuningmesse",
+      "ort": "Friedrichshafen", "region": "Baden-Württemberg", "land": "DE", "venue": "Messe Friedrichshafen", "strasse": "Neue Messe 1", "plz": "88046",
+      "termine": [{"start": "2027-05-06", "ende": "2027-05-09"}],
+      "zeit": "Öffnungszeiten auf der Website der Messe", "eintritt": "Tickets online",
+      "text": "Die Tuning World Bodensee ist die internationale Messe für Auto-Tuning, Lifestyle und Clubszene. 2027 läuft sie von Donnerstag bis Sonntag rund um das lange Himmelfahrtswochenende.",
+      "punkte": ["Vier Messetage in Friedrichshafen", "Tuning, Zubehör und Clubszene unter einem Dach"],
+      "veranstalter": "Messe Friedrichshafen", "links": [["Offizielle Website", "https://www.tuningworldbodensee.de/"], ["Instagram", "https://www.instagram.com/tuningworld_bodensee/"]],
+      "quelle": "tuningworldbodensee.de", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "low-scty-ps-arena-red-bull-ring", "name": "Low Scty PS Arena 2027 am Red Bull Ring", "kurz": "Low Scty PS Arena", "wo": "am Red Bull Ring", "art": "Auto-Festival",
+      "ort": "Spielberg", "region": "Steiermark", "land": "AT", "venue": "Red Bull Ring", "strasse": "Red Bull Ring Straße 1", "plz": "8724",
+      "termine": [{"start": "2027-05-08T10:00"}],
+      "zeit": "Beginn 10 Uhr, Einlass ab 8:30 Uhr", "eintritt": "ab 34,99 €, Kinder bis 12 Jahre frei", "preis": 34.99,
+      "text": "Die PS Arena von Low Scty geht am Red Bull Ring in die zwölfte Runde. Hunderte Fahrzeuge stehen direkt auf der Formel-1-Strecke, dazu kommen Beschleunigungsrennen und eine Stunt-Competition.",
+      "punkte": ["Cars on Track: Autos direkt auf der Rennstrecke", "Race402: Viertelmeile auf der Start-Ziel-Geraden", "Bikeforce26: Stunt-Competition für Motorräder", "Ein Teil der Einnahmen geht an soziale Projekte"],
+      "veranstalter": "S-D-M Entertainment & Marketing Consulting GmbH", "links": [["Tickets", "https://lowscty-eagq.vivenushop.com/event/low-scty-ps-arena-2027-am-red-bull-ring-eu5olw"], ["Offizielle Website", "https://psarena.at/"], ["Instagram", "https://www.instagram.com/lowscty_official/"]],
+      "quelle": "Ticketshop des Veranstalters", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "oz-deluxe-oschatz", "name": "OZ Deluxe 2027", "art": "Tuningtreffen",
+      "ort": "Oschatz", "region": "Sachsen", "land": "DE", "venue": "Altes Tonwerk Oschatz", "strasse": "Tonwerke 2", "plz": "04758", "koord": [51.296, 13.085],
+      "termine": [{"start": "2027-05-08T17:00"}],
+      "zeit": "ab 17 Uhr, Einlass für Fahrzeuge ab 16 Uhr", "eintritt": "5 € für Besucher, 15 € pro Fahrzeug", "preis": 5,
+      "text": "OZ Deluxe ist das kleinere, ausgewählte Event von OZ SunDaylight. Es findet 2027 zum zweiten Mal statt, im Alten Tonwerk in Oschatz, markenoffen und mit rund 150 Fahrzeugen.",
+      "punkte": ["Bewerbung mit Fahrzeug vom 1. Dezember 2026 bis 31. März 2027 über DeepDays", "Essen, Getränke und Hüpfburg", "Gästeparkplätze sind begrenzt"],
+      "veranstalter": "OZ SunDaylight", "links": [["Tickets und Bewerbung", "https://my.deepdays.de/ozsundaylight-ozdeluxe-479"], ["Instagram", "https://www.instagram.com/oz_sundaylight/"]],
+      "quelle": "Ticketseite des Veranstalters", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "zuffenbuddies-season-opening-schorndorf", "name": "Zuffenbuddies Season Opening 2027", "kurz": "Zuffenbuddies Season Opening", "art": "Saisoneröffnung",
+      "ort": "Schorndorf", "region": "Baden-Württemberg", "land": "DE", "venue": "", "strasse": "Gmünder Straße 65", "plz": "73614",
+      "termine": [{"start": "2027-05-09"}],
+      "zeit": "Uhrzeit gibt der Veranstalter noch bekannt", "eintritt": "8 €", "preis": 8,
+      "text": "Die Zuffenbuddies eröffnen ihre Saison am Sonntag, 9. Mai 2027, in Schorndorf im Remstal. Datum und Ort stehen, die Uhrzeit folgt.",
+      "punkte": ["Offen für alle Fahrzeuge", "Eintritt 8 €"],
+      "veranstalter": "Zuffenbuddies", "links": [["Instagram", "https://www.instagram.com/zuffenbuddies/"]],
+      "quelle": "Eintrag des Veranstalters in DriveLink", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "low-scty-ps-arena-nuerburgring", "name": "Low Scty PS Arena 2027 am Nürburgring", "kurz": "Low Scty PS Arena", "wo": "am Nürburgring", "art": "Auto-Festival",
+      "ort": "Nürburg", "region": "Rheinland-Pfalz", "land": "DE", "venue": "Nürburgring", "strasse": "Otto-Flimm-Straße", "plz": "53520",
+      "termine": [{"start": "2027-05-22"}],
+      "zeit": "Uhrzeiten auf der Website des Veranstalters", "eintritt": "Tickets online",
+      "text": "Zwei Wochen nach dem Termin in Österreich kommt die PS Arena an den Nürburgring. Der Veranstalter rechnet mit mehr als 3.000 Fahrzeugen auf der Strecke und im Fahrerlager.",
+      "punkte": ["Cars on Track auf dem Nürburgring", "Race402 auf der Start-Ziel-Geraden", "Drift-Show und Stunt-Competition", "Mehr als 75 Aussteller"],
+      "veranstalter": "Low Scty", "links": [["Offizielle Website und Tickets", "https://psarena.de/"], ["Eintrag beim Nürburgring", "https://nuerburgring.de/events/categories/automotive/ps-arena"], ["Instagram", "https://www.instagram.com/lowscty_official/"]],
+      "quelle": "psarena.de", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "castle-of-customs-eisenberg", "name": "The Castle of Customs 2027: Eisenberg Edition", "kurz": "The Castle of Customs", "art": "Tuningtreffen",
+      "ort": "Eisenberg", "region": "Thüringen", "land": "DE", "venue": "Schloss Christiansburg", "strasse": "", "plz": "07607", "koord": [50.968, 11.901],
+      "termine": [{"start": "2027-05-22T12:00", "ende": "2027-05-22T20:00"}],
+      "zeit": "12 bis 20 Uhr", "eintritt": "Angaben beim Veranstalter",
+      "text": "Tiefe Autos vor barocken Mauern: The Castle of Customs findet am Schloss Christiansburg in Eisenberg statt, in Kooperation mit der Stadt und am selben Tag wie das Mohrenfest.",
+      "punkte": ["Für getunte Autos, Klassiker und Motorräder", "Anmeldung mit Fahrzeug über DeepDays", "Trailerparkplätze vorhanden"],
+      "veranstalter": "Lowyal Crw", "links": [["Instagram", "https://www.instagram.com/lowyal.crw/"]],
+      "quelle": "Eintrag des Veranstalters in DriveLink", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "gsgm-autohof-loebichau", "name": "GSGM Tuningtreffen am Autohof Löbichau 2027", "kurz": "GSGM am Autohof Löbichau", "art": "Tuningtreffen",
+      "ort": "Löbichau", "region": "Thüringen", "land": "DE", "venue": "Esso Autohof Löbichau", "strasse": "Alte Straße 1", "plz": "04626", "koord": [50.873, 12.229],
+      "termine": [{"start": "2027-05-28T19:00", "ende": "2027-05-30T01:00"}],
+      "zeit": "Freitag und Samstag jeweils 19 bis 1 Uhr", "eintritt": "Tickets online",
+      "text": "Zwei Abende Tuning direkt an der A4: GSGM Events lädt am 28. und 29. Mai 2027 auf den Esso Autohof Löbichau bei Ronneburg.",
+      "punkte": ["dB-Contest und Show & Shine", "Händler- und Fressmeile", "Tombola und Feuerwerk"],
+      "veranstalter": "GSGM Events", "links": [["Bewerbung und Tickets", "https://www.gsgm-store.de/"], ["Instagram", "https://www.instagram.com/gsgm.events/"]],
+      "quelle": "Flyer des Veranstalters", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "opeltreffen-chemnitz-center", "name": "7. Opeltreffen im Chemnitz Center", "kurz": "Opeltreffen Chemnitz Center", "art": "Markentreffen",
+      "ort": "Chemnitz", "region": "Sachsen", "land": "DE", "venue": "Chemnitz Center, Haupteingang", "strasse": "Ringstraße 17", "plz": "09247", "koord": [50.864, 12.866],
+      "termine": [{"start": "2027-05-30T11:00", "ende": "2027-05-30T18:00"}],
+      "zeit": "11 bis 18 Uhr", "eintritt": "5 €, Kinder frei", "preis": 5,
+      "text": "Das Opel Team Chemnitz lädt zum siebten Mal vor den Haupteingang des Chemnitz Center. Zu sehen sind Old- und Youngtimer und Rallyefahrzeuge mit Blitz.",
+      "punkte": ["Pokale für die Top 10, den aufwendigsten Umbau, das älteste Auto und die weiteste Anreise", "Grill, Getränke und Eis", "Hüpfburg und Programm für Kinder"],
+      "veranstalter": "Opel Team Chemnitz e. V.", "links": [["Website des Vereins", "https://www.opel-team-chemnitz.de/"], ["Instagram", "https://www.instagram.com/opelteamchemnitz/"]],
+      "quelle": "Angaben des Veranstalters", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "meet-the-ring-hockenheim", "name": "Meet the Ring 2027", "art": "Auto-Festival",
+      "ort": "Hockenheim", "region": "Baden-Württemberg", "land": "DE", "venue": "Hockenheimring Baden-Württemberg", "strasse": "Am Motodrom 1", "plz": "68766",
+      "termine": [{"start": "2027-06-12"}],
+      "zeit": "Uhrzeiten gibt der Veranstalter noch bekannt", "eintritt": "25 € zu Fuß, Autoticket ab 34 €, Kinder bis 14 Jahre frei", "preis": 25,
+      "text": "Ein Tag Autofestival auf dem ganzen Hockenheimring: Showcars stehen direkt auf der Rennstrecke, in der Sachskurve läuft die Driftchallenge. Für die Main-Area im Fahrerlager brauchst du keine Bewerbung.",
+      "punkte": ["200 Showcars auf der Strecke, 50 VIP-Fahrzeuge in der Boxengasse", "Achtelmeile-Battles auf der Start-Ziel-Geraden", "Drifttaxi, Burnout-Area und Leistungsprüfstand", "Show-Area nur mit Bewerbung über die DeepDays-App"],
+      "veranstalter": "Meet the Ring", "links": [["Offizielle Website", "https://www.meet-the-ring.com/"], ["Ticketshop des Hockenheimrings", "https://tickets.hockenheimring.de/"]],
+      "quelle": "meet-the-ring.com", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "rendeepvous-zwickau", "name": "RENDEEPVOUS 2027", "art": "Tuningtreffen",
+      "ort": "Zwickau", "region": "Sachsen", "land": "DE", "venue": "Sparkassen-Arena Zwickau", "strasse": "Bergmannsstraße 1", "plz": "08056", "koord": [50.704, 12.497],
+      "termine": [{"start": "2027-06-12T19:00", "ende": "2027-06-13T01:00"}],
+      "zeit": "19 bis 1 Uhr", "eintritt": "Tickets online",
+      "text": "Das Sommer-Event von GSGM Events in Zwickau nutzt die Messehalle und das Außengelände der Sparkassen-Arena.",
+      "punkte": ["Show & Shine", "dB-Contest und Car-HiFi-Contest", "Händler- und Fressmeile, Tombola"],
+      "veranstalter": "GSGM Events", "links": [["Bewerbung und Tickets", "https://www.gsgm-store.de/"], ["Instagram", "https://www.instagram.com/gsgm.events/"]],
+      "quelle": "Flyer des Veranstalters", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "green-valley-stance-meet-allgaeu", "name": "Green Valley Stance Meet 2.0", "art": "Tuningtreffen",
+      "ort": "Biessenhofen", "region": "Bayern", "land": "DE", "venue": "Agrarhandel Geser & Pfefferle", "strasse": "Dietweg 30", "plz": "87640",
+      "termine": [{"start": "2027-06-26T18:00"}],
+      "zeit": "ab 18 Uhr", "eintritt": "5 € für Besucher, 35 € für Aussteller", "preis": 5,
+      "text": "Stance zwischen alten Stadeln: Das Green Valley Stance Meet holt rund 200 ausgewählte Fahrzeuge ins Allgäu, drinnen und draußen, vom Abendlicht bis in die Nacht.",
+      "punkte": ["Ausstellerplätze nur mit Bewerbung, Start am 1. Januar 2027", "Live-DJ, Essen und Getränke", "Camping möglich"],
+      "veranstalter": "Green Valley Stance Meet", "links": [["Bewerbung", "https://my.deepdays.de/greenvalleystancemeet-greenvalleystancemeet-275"], ["Instagram", "https://www.instagram.com/greenvalleystancemeet/"]],
+      "quelle": "Eventseite des Veranstalters", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "tuning-charity-meet-schoenau", "name": "Tuning Charity Meet Vol. 3", "art": "Tuningtreffen",
+      "ort": "Schönau (Odenwald)", "region": "Baden-Württemberg", "land": "DE", "venue": "Festplatz Schönau", "strasse": "Bahnhofstraße", "plz": "69250",
+      "termine": [{"start": "2027-06-27T10:00", "ende": "2027-06-27T18:00"}],
+      "zeit": "10 bis 18 Uhr", "eintritt": "Angaben beim Veranstalter",
+      "text": "Die Tuning Freunde Odenwald veranstalten ihr Charity Meet zum dritten Mal, auf dem Festplatz in Schönau bei Heidelberg. Das Treffen ist markenoffen.",
+      "punkte": ["Alle Marken und Fahrzeuge willkommen", "Treffen für den guten Zweck"],
+      "veranstalter": "Tuning Freunde Odenwald", "links": [["Instagram", "https://www.instagram.com/tuningfreundeodenwald/"]],
+      "quelle": "Angaben des Veranstalters", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "entspannt-im-tal-ottendorf", "name": "Entspannt im Tal 2027: The Return", "kurz": "Entspannt im Tal", "art": "Tuningtreffen",
+      "ort": "Ottendorf", "region": "Thüringen", "land": "DE", "venue": "", "strasse": "", "plz": "07646", "koord": [50.827, 11.823],
+      "termine": [{"start": "2027-07-03T13:00", "ende": "2027-07-04T00:00"}],
+      "zeit": "13 bis 24 Uhr", "eintritt": "Angaben beim Veranstalter",
+      "text": "Zurück auf die Wiese: Entspannt im Tal kehrt am 3. Juli 2027 nach Ottendorf in Thüringen zurück. Es geht um Autos und Motorräder, Musik und einen ruhigen Sommertag im Grünen.",
+      "punkte": ["Für getunte Autos, Klassiker, Elektroautos und Motorräder", "Anmeldung mit Fahrzeug über DeepDays", "Anfahrt im Ort ausgeschildert"],
+      "veranstalter": "Lowyal Crw", "links": [["Instagram", "https://www.instagram.com/entspannt_im_tal/"]],
+      "quelle": "Eintrag des Veranstalters in DriveLink", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "iron-drift-king-ferropolis", "name": "Iron Drift King 2027", "art": "Drift-Festival",
+      "ort": "Gräfenhainichen", "region": "Sachsen-Anhalt", "land": "DE", "venue": "Ferropolis", "strasse": "Ferropolisstraße 1", "plz": "06773", "koord": [51.759, 12.449],
+      "termine": [{"start": "2027-08-19", "ende": "2027-08-21"}],
+      "zeit": "Zeitplan auf der Website des Veranstalters", "eintritt": "Vorverkauf ab 24. Dezember 2026, 10 Uhr",
+      "text": "Driften zwischen alten Tagebaugroßgeräten: Beim Iron Drift King in Ferropolis fahren internationale Profis an drei Tagen um den Sieg.",
+      "punkte": ["Donnerstag, 19. August: Training", "Freitag und Samstag: Qualifying und Battles", "Car Show, Aussteller und Camping"],
+      "veranstalter": "Iron Drift King", "links": [["Offizielle Website und Tickets", "https://www.irondriftking.de/"], ["Eintrag bei Ferropolis", "https://www.ferropolis.de/events/"], ["Instagram", "https://www.instagram.com/irondriftking/"]],
+      "quelle": "ferropolis.de", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "oz-sundaylight-oschatz", "name": "OZ SunDaylight 2027", "art": "Tuningtreffen",
+      "ort": "Oschatz", "region": "Sachsen", "land": "DE", "venue": "Flugplatz Oschatz", "strasse": "Wermsdorfer Straße 36", "plz": "04758", "koord": [51.296, 13.085],
+      "termine": [{"start": "2027-08-29"}],
+      "zeit": "Uhrzeiten gibt der Veranstalter noch bekannt", "eintritt": "Tickets vor Ort",
+      "text": "Das große Treffen von OZ SunDaylight findet am letzten Augustsonntag auf dem Flugplatz Oschatz statt. Es ist markenoffen, und Tickets gibt es direkt vor Ort.",
+      "punkte": ["Jedes Tuning-Fahrzeug ist willkommen", "Kein Vorverkauf nötig"],
+      "veranstalter": "OZ SunDaylight", "links": [["Instagram", "https://www.instagram.com/oz_sundaylight/"]],
+      "quelle": "Angaben des Veranstalters", "geprueft": "2026-12-23"
+    },
+    {
+      "slug": "opeltreffen-langenleuba", "name": "Warum liegt hier Stroh? Opeltreffen 2027", "kurz": "Opeltreffen Langenleuba", "art": "Markentreffen",
+      "ort": "Penig", "region": "Sachsen", "land": "DE", "venue": "Reitsportanlage Langenleuba-Niedersteinbach", "strasse": "", "plz": "09322", "koord": [50.955, 12.669],
+      "termine": [{"start": "2027-09-03T16:00", "ende": "2027-09-05T12:00"}],
+      "zeit": "Freitag ab 16 Uhr bis Sonntagmittag", "eintritt": "Tageskarte 10 €, Camping mit Fahrzeug 30 € im Vorverkauf", "preis": 10,
+      "text": "Das Opel Team Chemnitz veranstaltet sein erstes Wochenendtreffen mit Camping direkt neben dem Auto. Freitag läuft die 80er-, 90er- und 2000er-Party, Samstag spielt eine Live-Band.",
+      "punkte": ["Ausstellung nur für Opel, Camping für alle", "Fahrzeugbewertung und Clubspiele", "Duschen im Camping-Preis enthalten", "Kinder unter 14 Jahren frei"],
+      "veranstalter": "Opel Team Chemnitz e. V.", "links": [["Infos und Tickets", "https://www.opel-team-chemnitz.de/warum-liegt-hier-stroh/"], ["Instagram", "https://www.instagram.com/opelteamchemnitz/"]],
+      "quelle": "opel-team-chemnitz.de", "geprueft": "2026-12-23"
+    }
+  ]
+}

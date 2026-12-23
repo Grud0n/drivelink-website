@@ -1,40 +1,20 @@
-# DriveLink Website
+# DriveLink – App für Autotreffen und gemeinsame Ausfahrten
 
-Statische Landing Page für DriveLink (Support, Datenschutz, Impressum), gehostet über GitHub Pages unter [drivelink-app.de](https://drivelink-app.de).
+Quellcode der Website [drivelink-app.de](https://drivelink-app.de/). DriveLink ist eine kostenlose iPhone-App: Autotreffen in der Nähe finden, Routen planen, in der Gruppe abstimmen und als Kolonne mit Live-Karte fahren.
 
-## Setup (einmalig)
+- **App laden:** [DriveLink im App Store](https://apps.apple.com/de/app/drivelink-carmeets-spots/id6761045574)
+- **Termine:** [Autotreffen 2027](https://drivelink-app.de/autotreffen-termine.html) · [Autotreffen in Sachsen](https://drivelink-app.de/autotreffen-sachsen.html)
+- **Mehr:** [Autotreffen finden](https://drivelink-app.de/autotreffen-finden.html) · [Gemeinsame Ausfahrten](https://drivelink-app.de/gemeinsame-ausfahrten.html) · [Apps im Vergleich](https://drivelink-app.de/autotreffen-app-vergleich.html) · [FAQ](https://drivelink-app.de/faq.html)
+- **Instagram:** [@drivelink.app](https://www.instagram.com/drivelink.app/)
 
-1. **Repo auf GitHub anlegen**: neues Repo erstellen, z. B. `drivelink-website` (öffentlich, da GitHub Pages im Free-Plan nur bei öffentlichen Repos ohne GitHub Pro funktioniert).
-2. Diesen Ordner als Remote pushen:
-   ```bash
-   git remote add origin <URL des neuen GitHub-Repos>
-   git branch -M main
-   git push -u origin main
-   ```
-3. Im GitHub-Repo: **Settings → Pages**
-   - Source: `Deploy from a branch`
-   - Branch: `main`, Ordner `/ (root)`
-   - Custom domain: `drivelink-app.de` eintragen, **Enforce HTTPS** aktivieren (kann erst nach DNS-Check angehakt werden)
-4. **DNS beim Domain-Anbieter einrichten** (dort, wo `drivelink-app.de` gekauft wurde):
-   - 4× A-Records auf `@`/Root zeigend auf die GitHub-Pages-IPs:
-     ```
-     185.199.108.153
-     185.199.109.153
-     185.199.110.153
-     185.199.111.153
-     ```
-   - Falls auch `www.drivelink-app.de` funktionieren soll: CNAME-Record `www` → `<github-username>.github.io`
-   - DNS-Änderungen können bis zu 24h dauern.
+*DriveLink is a free iPhone app for car meets and group drives, made in Dresden, Germany. [English version](https://drivelink-app.de/en/)*
 
-## Vor dem Live-Schalten
+## Entwicklung
 
-- ~~Impressum ausfüllen~~ erledigt (echte Anschrift eingetragen).
-- **Datenschutzerklärung** ([datenschutz.html](datenschutz.html)) ist ein Entwurf – vor Veröffentlichung im App Store rechtlich prüfen lassen.
-- Support-Kontakt läuft vorerst direkt über `support.drivelink.app@gmail.com` (kein `support@drivelink-app.de`, da INWX-E-Mail-Hosting/MailProxy extra kostet – bei Bedarf später per ImprovMX o. ä. kostenlos nachrüsten).
+Statische Seiten ohne Framework, gehostet über GitHub Pages (Branch `main`, Ordner `/`). Lokal ansehen: `python3 -m http.server 8000`.
 
-## Lokal ansehen
+Die Terminseiten werden erzeugt, nicht von Hand bearbeitet:
 
-Einfach `index.html` im Browser öffnen, oder mit einem lokalen Server:
-```bash
-python3 -m http.server 8000
-```
+1. Treffen in `_tools/termine.json` eintragen, nur mit Bestätigung des Veranstalters
+2. `python3 _tools/build.py` baut Kalender, Sachsen-Seite, Einzelseiten, App-Vergleich und Sitemap
+3. Nach dem Veröffentlichen: `python3 _tools/indexnow.py` meldet geänderte Seiten an Bing
