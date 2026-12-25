@@ -208,11 +208,11 @@
       "slug": "iron-drift-king-ferropolis", "name": "Iron Drift King 2027", "art": "Drift-Festival",
       "ort": "Gräfenhainichen", "region": "Sachsen-Anhalt", "land": "DE", "venue": "Ferropolis", "strasse": "Ferropolisstraße 1", "plz": "06773", "koord": [51.759, 12.449],
       "termine": [{"start": "2027-08-19", "ende": "2027-08-21"}],
-      "zeit": "Zeitplan auf der Website des Veranstalters", "eintritt": "Vorverkauf ab 24. Dezember 2026, 10 Uhr",
+      "zeit": "Zeitplan auf der Website des Veranstalters", "eintritt": "Tagesticket ab 91,99 €, Festivalticket ab 141,99 €, Camping extra", "preis": 91.99,
       "text": "Driften zwischen alten Tagebaugroßgeräten: Beim Iron Drift King in Ferropolis fahren internationale Profis an drei Tagen um den Sieg.",
-      "punkte": ["Donnerstag, 19. August: Training", "Freitag und Samstag: Qualifying und Battles", "Car Show, Aussteller und Camping"],
+      "punkte": ["Donnerstag, 19. August: Training", "Freitag und Samstag: Qualifying und Battles", "Car Show, Aussteller und Camping", "Preise im Vorverkauf inklusive 2,99 € Ticketgebühr, Kinder bis 6 Jahre frei"],
       "veranstalter": "Iron Drift King", "links": [["Offizielle Website und Tickets", "https://www.irondriftking.de/"], ["Eintrag bei Ferropolis", "https://www.ferropolis.de/events/"], ["Instagram", "https://www.instagram.com/irondriftking/"]],
-      "quelle": "ferropolis.de", "geprueft": "2026-12-23"
+      "quelle": "irondriftking.de", "geprueft": "2026-12-25"
     },
     {
       "slug": "oz-sundaylight-oschatz", "name": "OZ SunDaylight 2027", "art": "Tuningtreffen",
