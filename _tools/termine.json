@@ -28,11 +28,11 @@
       "slug": "mtm-ice-race", "name": "MTM Ice Race 2027", "art": "Eisrennen",
       "ort": "Tragöß", "region": "Steiermark", "land": "AT", "venue": "Winterfahrtraining Zenz", "strasse": "Pichl-Großdorf 27", "plz": "8612",
       "termine": [{"start": "2027-01-16T09:00"}],
-      "zeit": "ab 9 Uhr", "eintritt": "20 € im Vorverkauf, Kinder bis 12 Jahre frei", "preis": 20,
+      "zeit": "ab 9 Uhr", "eintritt": "20 € im Vorverkauf, 25 € vor Ort, Kinder bis 12 Jahre frei", "preis": 20,
       "text": "Rennen auf Eis und Schnee mitten in den steirischen Bergen: Beim MTM Ice Race fahren mehrere Fahrzeugklassen gegeneinander, dazwischen gibt es Showruns. Angekündigt ist auch ein originales Rallyecross-Auto von Ken Block.",
       "punkte": ["Eisrennen in verschiedenen Fahrzeugklassen", "Showruns mit Rallyeautos und Sportwagen", "Fahrer können sich beim Veranstalter bewerben"],
       "veranstalter": "MTM Michael Tautscher Motorsport", "links": [["Offizielle Website", "https://zenzsee.at/ice-race-2027/"], ["Instagram", "https://www.instagram.com/winterfahrtraining_zenz/"]],
-      "quelle": "zenzsee.at", "geprueft": "2026-12-23"
+      "quelle": "zenzsee.at", "geprueft": "2026-12-29"
     },
     {
       "slug": "ice-king-battle-schoeneck", "name": "RD48 Ice King Battle 2027", "kurz": "Ice King Battle", "art": "Motorsport-Show",
